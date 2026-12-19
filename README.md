@@ -1,19 +1,21 @@
 ## Guilherme Alvarez Barboza 
 
-### Olá, me chamo Guilherme!
+### Hi everyone!
 
-Desenvolvedor Fullstack com experiência profissional no desenvolvimento de aplicações web, atuando no front-end e back-end. Trabalho principalmente com React.js, Next.js e Node.js, seguindo boas práticas de programação e testes.
+Fullstack Developer with professional experience building web and mobile applications. I primarily work with Node.js, React, React Native, and Next.js, focusing on clean code, software architecture, and maintainable solutions.
+
+I'm also expanding my knowledge of DevOps and infrastructure, focusing on CI/CD pipelines, process automation, server configuration and application deployment.
 <hr />
-  
-<div style="display: inline_block"><br>
-  <img align="center" alt="Gui-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="Gui-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="Gui-Sass" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" />
-  <img align="center" alt="Gui-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="Gui-Ts" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg">
+
+## Technology and tools
+<div style="display: inline_block">
   <img align="center" alt="Gui-React" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
   <img align="center" alt="Gui-Next" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" />
   <img align="center" alt="Gui-Node" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" />
+  <img align="center" alt="Gui-Express" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg" />  
+  <img align="center" alt="Gui-Nest" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nestjs/nestjs-original.svg" />
+  <img align="center" alt="Gui-Docker" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" />
+  <img align="center" alt="Gui-Nginx" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nginx/nginx-original.svg" />
 </div>
   
   ##
@@ -21,7 +23,5 @@ Desenvolvedor Fullstack com experiência profissional no desenvolvimento de apli
  <div>
    <a href="mailto:gui06barboza@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
    <a href="https://www.linkedin.com/in/guilherme-alvarez-barboza-44388318b/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
- </div
-   
- ![Snake animation](https://github.com/GuilhermeAlvarez-00/GuilhermeAlvarez-00/blob/output/github-contribution-grid-snake.svg)
+ </div>
    
